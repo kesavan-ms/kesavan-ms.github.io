@@ -33,7 +33,7 @@ Co-organizer · Spring 2024, Summer 2024–2026
 
 Co-organizer · [Spring 2026](https://caabsatunl.github.io/CAABS/current.html), with [Robert Ireland](https://robertirelandmath.github.io/)
 
-Collaborative reading and problem sessions using [Swanson](https://www.math.purdue.edu/~iswanso/) and [Huneke](https://www.math.virginia.edu/people/clh4xd/)’s textbook on [Integral Closure](https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf).
+Collaborative reading and problem-solving sessions using [Swanson](https://www.math.purdue.edu/~iswanso/) and [Huneke](https://www.math.virginia.edu/people/clh4xd/)’s textbook on [Integral Closure](https://www.math.purdue.edu/~iswanso/book/SwansonHuneke.pdf).
 
 ### [Cohomology Club](https://sites.google.com/view/cohomologyclub/home)
 
