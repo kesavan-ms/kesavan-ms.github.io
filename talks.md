@@ -107,7 +107,8 @@ Program member · *Commutative Algebra, Representation Theory, and other Interac
 - **July:** [Singularities in Commutative Algebra through Cohomological Methods](https://www.slmath.org/summer-schools/1150), SLMath, Berkeley, California
 - **May:** [Pan-American School in Commutative Algebra 2.0](https://jack-jeffries.github.io/PASCA26/PASCA.html), CIMAT, Guanajuato, Mexico
 - **April:** [A Celebration of Golod’s Mathematical Legacy](https://warwick.ac.uk/fac/sci/maths/research/events/2025-2026/golod2026/), University of Warwick, United Kingdom
-- **April:** [AMS Spring Central Sectional Meeting](https://www.ams.org/meetings/sectional/2323_program.html), North Dakota State University, Fargo, North Dakota
+- **April:** [AMS Spring Central Sectional Meeting](https://www.ams.org/meetings/sectional/2323_program.html), North Dakota State University, Fargo, North Dakota<br>
+  *Talk: The arithmetic rank of residual intersections of a complete intersection ideal*
 - **March:** [CA+](https://www-users.cse.umn.edu/~cberkesc/CA/CA2026.html), Iowa State University, Ames, Iowa
 
 ### 2025 {#conferences-2025}
