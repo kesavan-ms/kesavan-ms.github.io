@@ -23,6 +23,8 @@ Program member · *Commutative Algebra, Representation Theory, and other Interac
 
 ## Invited talks
 
+- **Annihilators of local cohomology in unramified mixed characteristic**<br>
+  [CMS Winter Meeting](https://winter26.cms.math.ca/), Montréal, Canada · December 12, 2026
 - **The arithmetic rank of residual intersections of a complete intersection ideal**<br>
   AMS Spring Central Sectional Meeting, North Dakota State University, Fargo · April 18, 2026
 - **The arithmetic rank of residual intersections of a complete intersection ideal**<br>
@@ -98,6 +100,8 @@ Program member · *Commutative Algebra, Representation Theory, and other Interac
 
 ### 2026 {#conferences-2026}
 
+- **December:** [CMS Winter Meeting](https://winter26.cms.math.ca/), Montréal, Canada<br>
+  *Talk: Annihilators of local cohomology in unramified mixed characteristic*
 - **October:** [Arbeitsgemeinschaft: New Homological Methods in Toric Geometry](https://www.commalg.org/event/oberwolfach-arbeitsgemeinschaft-on-new-homological-methods-in-toric-geometry/), Oberwolfach, Germany
 - **August:** [URiCA (Upcoming Researchers in Commutative Algebra)](https://urica-unl.github.io/), Lincoln, Nebraska
 - **July:** [Singularities in Commutative Algebra through Cohomological Methods](https://www.slmath.org/summer-schools/1150), SLMath, Berkeley, California
