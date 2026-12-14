@@ -24,7 +24,7 @@ Program member · *Commutative Algebra, Representation Theory, and other Interac
 ## Invited talks
 
 - **Annihilators of local cohomology in unramified mixed characteristic**<br>
-  [CMS Winter Meeting](https://winter26.cms.math.ca/), Montréal, Canada · December 12, 2026
+  CMS Winter Meeting, Montréal, Canada · December 12, 2026
 - **The arithmetic rank of residual intersections of a complete intersection ideal**<br>
   AMS Spring Central Sectional Meeting, North Dakota State University, Fargo · April 18, 2026
 - **The arithmetic rank of residual intersections of a complete intersection ideal**<br>
