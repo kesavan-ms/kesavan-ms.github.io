@@ -10,10 +10,6 @@ description: "Publications and preprints by Kesavan Mohana Sundaram in commutati
 I work in commutative algebra and homological algebra, and their interactions with algebraic geometry. My interests include arithmetic rank, local cohomology, cohomological support varieties, modules of finite length and finite projective dimension, and symbolic powers. For projects in preparation, contact me.
 {: .research-intro}
 
-## Published papers
+## Articles
 
-{% include papers.html category="published" %}
-
-## Preprints
-
-{% include papers.html category="preprint" %}
+{% include papers.html %}
