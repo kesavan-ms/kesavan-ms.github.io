@@ -103,7 +103,8 @@ Program member · *Commutative Algebra, Representation Theory, and other Interac
 - **December:** [CMS Winter Meeting](https://winter26.cms.math.ca/), Montréal, Canada<br>
   *Talk: Annihilators of local cohomology in unramified mixed characteristic*
 - **October:** [Arbeitsgemeinschaft: New Homological Methods in Toric Geometry](https://www.commalg.org/event/oberwolfach-arbeitsgemeinschaft-on-new-homological-methods-in-toric-geometry/), Oberwolfach, Germany
-- **August:** [URiCA (Upcoming Researchers in Commutative Algebra)](https://urica-unl.github.io/), Lincoln, Nebraska
+- **August:** [URiCA (Upcoming Researchers in Commutative Algebra)](https://urica-unl.github.io/), Lincoln, Nebraska<br>
+  *Turbo talk: Arithmetic rank of classical nullcones*
 - **July:** [Singularities in Commutative Algebra through Cohomological Methods](https://www.slmath.org/summer-schools/1150), SLMath, Berkeley, California
 - **May:** [Pan-American School in Commutative Algebra 2.0](https://jack-jeffries.github.io/PASCA26/PASCA.html), CIMAT, Guanajuato, Mexico<br>
   *Poster: Arithmetic rank of residual intersections and determinantal nullcones* · [PDF]({{ '/poster.pdf' | relative_url }})
